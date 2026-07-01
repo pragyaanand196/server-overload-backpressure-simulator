@@ -1,0 +1,6 @@
+{
+  "name": "Server Overload and Backpressure Simulator",
+  "description": "An educational simulation project demonstrating server overload, traffic throttling, queue management, and backpressure handling in distributed systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
